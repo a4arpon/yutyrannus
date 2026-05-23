@@ -1,0 +1,14 @@
+{
+  "aria2c": {
+    "downloaded": false,
+    "isSystemNative": true
+  },
+  "yt_dlp": {
+    "downloaded": false,
+    "isSystemNative": false
+  },
+  "ffmpeg": {
+    "downloaded": false,
+    "isSystemNative": false
+  }
+}

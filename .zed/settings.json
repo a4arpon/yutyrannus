@@ -1,0 +1,17 @@
+{
+  "language_servers": ["gopls", "snippet-completion-server", "codebook", "json-language-server"],
+    "lsp": {
+      "gopls": {
+        "initialization_options": {
+          "codelenses": {
+            "test": true,
+            "generate": true,
+            "regenerate_cgo": true,
+            "tidy": true,
+            "upgrade_dependency": true,
+            "vendor": true
+          }
+        }
+      }
+    }
+}
